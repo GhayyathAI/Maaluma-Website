@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101e3c">
+<meta name="description" content="معلومة — موسوعة إسلامية تعليمية تضم معلومات موثوقة ومختصرة، وتعمل دون إنترنت.">
+<title>معلومة | المعرفة بين يديك</title>
+<style>
+:root {
+  --navy:#101e3c;
+  --blue:#193b70;
+  --gold:#d9b45b;
+  --cream:#f8f6f0;
+  --text:#243047;
+  --muted:#6b7484;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Tahoma,"Arial",sans-serif;
+  background:var(--cream);
+  color:var(--text);
+  line-height:1.9;
+}
+a{text-decoration:none}
+header{
+  background:var(--navy);
+  color:white;
+  padding:22px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{
+  width:48px;height:48px;border-radius:15px;
+  display:grid;place-items:center;
+  background:linear-gradient(145deg,#f2d58a,#c59a3d);
+  color:var(--navy);font-size:25px;font-weight:bold;
+}
+.brand strong{font-size:23px}
+.brand small{display:block;color:#d6ddeb;font-size:12px}
+nav a{color:#fff;margin-right:20px;font-size:14px}
+.hero{
+  position:relative;overflow:hidden;
+  padding:85px 7% 90px;
+  color:white;
+  background:
+    radial-gradient(circle at 12% 20%,#31558a 0,transparent 30%),
+    linear-gradient(130deg,#101e3c,#1d467e);
+}
+.hero:after{
+  content:"";position:absolute;width:360px;height:360px;
+  border:1px solid #ffffff19;border-radius:50%;
+  left:-100px;bottom:-210px;
+  box-shadow:0 0 0 35px #ffffff08,0 0 0 75px #ffffff06;
+}
+.hero-content{position:relative;z-index:1;max-width:760px}
+.eyebrow{color:#f0d18a;font-size:14px;font-weight:bold}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.35;margin:16px 0}
+.hero p{font-size:18px;color:#e0e7f2;max-width:650px}
+.actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}
+.btn{
+  display:inline-block;padding:13px 25px;border-radius:12px;
+  font-weight:bold;transition:.2s;
+}
+.btn:hover{transform:translateY(-3px)}
+.primary{background:var(--gold);color:#172440}
+.secondary{border:1px solid #ffffff65;color:white}
+.section{padding:65px 7%}
+.section-title{text-align:center;margin-bottom:35px}
+.section-title h2{color:var(--navy);font-size:30px;margin:0 0 8px}
+.section-title p{color:var(--muted);margin:0}
+.features{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:18px;
+}
+.feature{
+  background:white;padding:25px;border-radius:18px;
+  border:1px solid #e9e5dc;
+  box-shadow:0 8px 25px #17244008;
+}
+.feature .symbol{font-size:29px}
+.feature h3{color:var(--blue);margin:10px 0 5px}
+.feature p{color:var(--muted);font-size:14px;margin:0}
+.download{
+  margin:10px 7% 70px;padding:45px 25px;text-align:center;
+  border-radius:24px;color:white;
+  background:linear-gradient(130deg,#142b50,#244d80);
+}
+.download h2{font-size:30px;margin:0 0 10px}
+.download p{color:#dce5f3;margin:0 0 22px}
+.download .btn{background:var(--gold);color:#172440}
+footer{
+  background:#0b1730;color:#d3dbea;text-align:center;
+  padding:25px 15px;font-size:13px;
+}
+footer strong{color:#f0d18a}
+@media(max-width:600px){
+  header{padding:16px 5%}
+  nav{display:none}
+  .hero{padding:65px 6%}
+  .section{padding:48px 6%}
+  .download{margin:5px 5% 45px}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">م</div>
+    <div>
+      <strong>معلومة</strong>
+      <small>المعرفة بين يديك</small>
+    </div>
+  </div>
+  <nav>
+    <a href="#about">عن التطبيق</a>
+    <a href="#features">المميزات</a>
+    <a href="#download">التنزيل</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-content">
+    <div class="eyebrow">موسوعة إسلامية تعليمية</div>
+    <h1>كل يوم معلومة<br>تضيف إلى معرفتك</h1>
+    <p>
+      اكتشف مجموعة واسعة من المعلومات الإسلامية المختصرة
+      والنافعة، في تجربة قراءة عربية مريحة، تجمع المعرفة
+      والبساطة في تطبيق واحد.
+    </p>
+    <div class="actions">
+      <a class="btn primary" href="https://github.com/GhayyathAI/Maaluma/releases/latest/download/Maaluma.apk">
+        تنزيل التطبيق الآن
+      </a>
+      <a class="btn secondary" href="#features">اكتشف المميزات</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="section-title">
+    <h2>المعرفة أقرب إليك</h2>
+    <p>تطبيق صُمم لتكون المعلومة النافعة في متناول يدك.</p>
+  </div>
+  <div class="features" id="features">
+    <article class="feature">
+      <div class="symbol">📚</div>
+      <h3>موسوعة متنوعة</h3>
+      <p>مئات المعلومات الإسلامية المختصرة في موضوعات متنوعة.</p>
+    </article>
+    <article class="feature">
+      <div class="symbol">📴</div>
+      <h3>يعمل دون إنترنت</h3>
+      <p>اطّلع على المعلومات المحفوظة داخل التطبيق دون الحاجة إلى اتصال.</p>
+    </article>
+    <article class="feature">
+      <div class="symbol">🌟</div>
+      <h3>معلومة اليوم</h3>
+      <p>اكتشف معلومة جديدة كل يوم واجعل المعرفة عادة جميلة.</p>
+    </article>
+    <article class="feature">
+      <div class="symbol">🔖</div>
+      <h3>المفضلة والمشاركة</h3>
+      <p>احتفظ بالمعلومات التي تعجبك وشارك الفائدة مع الآخرين.</p>
+    </article>
+    <article class="feature">
+      <div class="symbol">🌙</div>
+      <h3>راحة في القراءة</h3>
+      <p>الوضع الليلي والتحكم بحجم الخط لتجربة قراءة مريحة.</p>
+    </article>
+    <article class="feature">
+      <div class="symbol">✨</div>
+      <h3>تصميم عربي أنيق</h3>
+      <p>واجهة عربية واضحة ومنظمة، صُممت لتسهيل الوصول إلى المعرفة.</p>
+    </article>
+  </div>
+</section>
+
+<section class="download" id="download">
+  <h2>ابدأ رحلتك مع المعرفة</h2>
+  <p>حمّل تطبيق معلومة على جهاز أندرويد واستمتع بالمعلومات في أي وقت.</p>
+  <a class="btn" href="https://github.com/GhayyathAI/Maaluma/releases/latest/download/Maaluma.apk">
+    ⬇ تنزيل تطبيق معلومة APK
+  </a>
+</section>
+</main>
+
+<footer>
+  <div>تطبيق <strong>معلومة</strong> — المعرفة بين يديك</div>
+  <div>تطوير: محمد عبد الرحمن غياث</div>
+  <div>© <span id="year"></span> جميع الحقوق محفوظة</div>
+</footer>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
